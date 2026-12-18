@@ -17,5 +17,5 @@ package com.effacy.jui.core.client.dom.jquery;
 
 public class JQueryVersion {
 
-    public static String VERSION = "3.7.1";
+    public static String VERSION = "4.1.0";
 }
